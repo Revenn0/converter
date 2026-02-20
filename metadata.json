@@ -1,0 +1,5 @@
+{
+  "name": "PCN Data Converter",
+  "description": "Convert complex PCN Excel data into a simplified format for processing.",
+  "requestFramePermissions": []
+}
